@@ -1,0 +1,157 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\USER\\Desktop\\Projet C# v4.0\\Projet C# v2.0\\projet\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DAD71C10-1182-4A6A-8628-A5BB54B62E06}|DAO\\DAO.csproj|c:\\users\\user\\desktop\\projet c# v4.0\\projet c# v2.0\\projet\\dao\\bondao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAD71C10-1182-4A6A-8628-A5BB54B62E06}|DAO\\DAO.csproj|solutionrelative:dao\\bondao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{320B168B-F15D-4DB1-A797-8C883DF96848}|projet\\projet.csproj|c:\\users\\user\\desktop\\projet c# v4.0\\projet c# v2.0\\projet\\projet\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{320B168B-F15D-4DB1-A797-8C883DF96848}|projet\\projet.csproj|solutionrelative:projet\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{320B168B-F15D-4DB1-A797-8C883DF96848}|projet\\projet.csproj|c:\\users\\user\\desktop\\projet c# v4.0\\projet c# v2.0\\projet\\projet\\testbondao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{320B168B-F15D-4DB1-A797-8C883DF96848}|projet\\projet.csproj|solutionrelative:projet\\testbondao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{320B168B-F15D-4DB1-A797-8C883DF96848}|projet\\projet.csproj|c:\\users\\user\\desktop\\projet c# v4.0\\projet c# v2.0\\projet\\projet\\testbondao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{320B168B-F15D-4DB1-A797-8C883DF96848}|projet\\projet.csproj|solutionrelative:projet\\testbondao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C67FDB45-7D88-4D72-B222-1B67272E4508}|Metier\\Metier.csproj|C:\\Users\\USER\\Desktop\\Projet C# v4.0\\Projet C# v2.0\\projet\\metier\\produit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C67FDB45-7D88-4D72-B222-1B67272E4508}|Metier\\Metier.csproj|solutionrelative:metier\\produit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{320B168B-F15D-4DB1-A797-8C883DF96848}|projet\\projet.csproj|c:\\users\\user\\desktop\\projet c# v4.0\\projet c# v2.0\\projet\\projet\\testdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{320B168B-F15D-4DB1-A797-8C883DF96848}|projet\\projet.csproj|solutionrelative:projet\\testdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{320B168B-F15D-4DB1-A797-8C883DF96848}|projet\\projet.csproj|c:\\users\\user\\desktop\\projet c# v4.0\\projet c# v2.0\\projet\\projet\\listebon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{320B168B-F15D-4DB1-A797-8C883DF96848}|projet\\projet.csproj|solutionrelative:projet\\listebon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{320B168B-F15D-4DB1-A797-8C883DF96848}|projet\\projet.csproj|C:\\Users\\USER\\Desktop\\Projet C# v4.0\\Projet C# v2.0\\projet\\projet\\ajouterbon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{320B168B-F15D-4DB1-A797-8C883DF96848}|projet\\projet.csproj|solutionrelative:projet\\ajouterbon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BonDAO.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Projet C# v4.0\\Projet C# v2.0\\projet\\DAO\\BonDAO.cs",
+              "RelativeDocumentMoniker": "DAO\\BonDAO.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Projet C# v4.0\\Projet C# v2.0\\projet\\DAO\\BonDAO.cs",
+              "RelativeToolTip": "DAO\\BonDAO.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAuwDoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T17:11:09.137Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Projet C# v4.0\\Projet C# v2.0\\projet\\projet\\Program.cs",
+              "RelativeDocumentMoniker": "projet\\Program.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Projet C# v4.0\\Projet C# v2.0\\projet\\projet\\Program.cs",
+              "RelativeToolTip": "projet\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T17:10:32.796Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Produit.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Projet C# v4.0\\Projet C# v2.0\\projet\\Metier\\Produit.cs",
+              "RelativeDocumentMoniker": "Metier\\Produit.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Projet C# v4.0\\Projet C# v2.0\\projet\\Metier\\Produit.cs",
+              "RelativeToolTip": "Metier\\Produit.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T19:47:16.741Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "testDAO.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Projet C# v4.0\\Projet C# v2.0\\projet\\projet\\testDAO.cs",
+              "RelativeDocumentMoniker": "projet\\testDAO.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Projet C# v4.0\\Projet C# v2.0\\projet\\projet\\testDAO.cs",
+              "RelativeToolTip": "projet\\testDAO.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAAwC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T16:51:25.543Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "testBonDAO.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Projet C# v4.0\\Projet C# v2.0\\projet\\projet\\testBonDAO.cs",
+              "RelativeDocumentMoniker": "projet\\testBonDAO.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Projet C# v4.0\\Projet C# v2.0\\projet\\projet\\testBonDAO.cs",
+              "RelativeToolTip": "projet\\testBonDAO.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAAADMAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T16:51:15.503Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "testBonDAO.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Projet C# v4.0\\Projet C# v2.0\\projet\\projet\\testBonDAO.cs",
+              "RelativeDocumentMoniker": "projet\\testBonDAO.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Projet C# v4.0\\Projet C# v2.0\\projet\\projet\\testBonDAO.cs [Design]",
+              "RelativeToolTip": "projet\\testBonDAO.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T16:49:49.977Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ListeBon.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Projet C# v4.0\\Projet C# v2.0\\projet\\projet\\ListeBon.cs",
+              "RelativeDocumentMoniker": "projet\\ListeBon.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Projet C# v4.0\\Projet C# v2.0\\projet\\projet\\ListeBon.cs [Design]",
+              "RelativeToolTip": "projet\\ListeBon.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T16:50:27.708Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AjouterBon.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Projet C# v4.0\\Projet C# v2.0\\projet\\projet\\AjouterBon.cs",
+              "RelativeDocumentMoniker": "projet\\AjouterBon.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Projet C# v4.0\\Projet C# v2.0\\projet\\projet\\AjouterBon.cs [Design]",
+              "RelativeToolTip": "projet\\AjouterBon.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T18:50:15.846Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

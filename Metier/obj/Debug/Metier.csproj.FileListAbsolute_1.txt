@@ -1,0 +1,12 @@
+C:\Users\Admin\Downloads\Projet C# v2.0\Projet C# v2.0\projet\Metier\bin\Debug\Metier.dll
+C:\Users\Admin\Downloads\Projet C# v2.0\Projet C# v2.0\projet\Metier\bin\Debug\Metier.pdb
+C:\Users\Admin\Downloads\Projet C# v2.0\Projet C# v2.0\projet\Metier\obj\Debug\Metier.csproj.AssemblyReference.cache
+C:\Users\Admin\Downloads\Projet C# v2.0\Projet C# v2.0\projet\Metier\obj\Debug\Metier.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Downloads\Projet C# v2.0\Projet C# v2.0\projet\Metier\obj\Debug\Metier.dll
+C:\Users\Admin\Downloads\Projet C# v2.0\Projet C# v2.0\projet\Metier\obj\Debug\Metier.pdb
+C:\Users\Admin\Desktop\Projet C# v2.0\Projet C# v2.0\projet\Metier\bin\Debug\Metier.dll
+C:\Users\Admin\Desktop\Projet C# v2.0\Projet C# v2.0\projet\Metier\bin\Debug\Metier.pdb
+C:\Users\Admin\Desktop\Projet C# v2.0\Projet C# v2.0\projet\Metier\obj\Debug\Metier.csproj.AssemblyReference.cache
+C:\Users\Admin\Desktop\Projet C# v2.0\Projet C# v2.0\projet\Metier\obj\Debug\Metier.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\Projet C# v2.0\Projet C# v2.0\projet\Metier\obj\Debug\Metier.dll
+C:\Users\Admin\Desktop\Projet C# v2.0\Projet C# v2.0\projet\Metier\obj\Debug\Metier.pdb
